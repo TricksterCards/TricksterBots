@@ -29,7 +29,7 @@ namespace TestBots
 
         [TestMethod]
         [DataRow("KD", "", "KDQD3D", 3, 0, DisplayName = "Lead high trump if need all tricks")]
-        [DataRow("KD", "", "KDQD3D", 4, 1, DisplayName = "Lead high trump if need all tricks")]
+        [DataRow("KD", "", "KDQD3D", 4, 1, DisplayName = "Lead high trump if need all remaining tricks after winning one")]
         [DataRow("3D", "", "KDQD3D", 2, 0, DisplayName = "Lead low trump if less than all tricks")]
         [DataRow("4D", "", "ACKC4D", 3, 0, DisplayName = "Lead highest trump if need all tricks")]
         [DataRow("KC", "", "KCJCQS", 3, 0, DisplayName = "Lead highest off-suit if need all tricks")]
